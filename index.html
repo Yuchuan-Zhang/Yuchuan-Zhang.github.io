@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- EDIT: page title and description (shown in search results and browser tabs) -->
+  <title>Yuchuan Zhang, Ph.D. Student in Mathematics at Purdue</title>
+  <meta name="description" content="Personal academic website of Yuchuan Zhang, a Ph.D. student in Mathematics at Purdue University working on Scientific Machine Learning, Numerical Analysis, and AI for Science.">
+  <!-- EDIT: once the site has a public address, add:
+       <link rel="canonical" href="https://your-domain/">
+       <meta property="og:url" content="https://your-domain/">
+       <meta property="og:image" content="https://your-domain/assets/img/portrait.jpg"> -->
+
+  <!-- Link previews (Slack, WeChat, LinkedIn, etc.) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Yuchuan Zhang, Ph.D. Student in Mathematics at Purdue">
+  <meta property="og:description" content="Scientific Machine Learning, Numerical Analysis, and AI for Science.">
+
+  <!-- Structured data for search engines. EDIT: keep in sync with the profile. -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yuchuan Zhang",
+      "jobTitle": "Ph.D. Student in Mathematics",
+      "email": "mailto:zhan5978@purdue.edu",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Purdue University",
+        "department": { "@type": "Organization", "name": "Department of Mathematics" }
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Washington" },
+        { "@type": "CollegeOrUniversity", "name": "Sichuan University" }
+      ],
+      "workLocation": {
+        "@type": "Place",
+        "name": "MATH 717, Department of Mathematics, Purdue University",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "150 N. University Street",
+          "addressLocality": "West Lafayette",
+          "addressRegion": "IN",
+          "postalCode": "47907-2067",
+          "addressCountry": "US"
+        }
+      },
+      "knowsAbout": ["Scientific Machine Learning", "Numerical Analysis", "AI for Science"],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=CGjCCDIAAAAJ",
+        "https://orcid.org/0009-0000-5101-4611",
+        "https://www.linkedin.com/in/yuchuan-zhang/"
+      ]
+    }
+  </script>
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fcfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11161d" media="(prefers-color-scheme: dark)">
+  <!-- Site icon, from tools/make_favicon.py: the SVG for most browsers, a PNG
+       for Safari (which shows SVG favicons only from version 26),
+       favicon.ico for older browsers, and a larger PNG for iPhone and iPad
+       home screens. -->
+  <link rel="icon" href="assets/img/favicon-96x96.png?v=2e0f2bed" type="image/png" sizes="96x96">
+  <link rel="icon" href="assets/img/favicon.svg?v=f2040c3b" type="image/svg+xml">
+  <link rel="shortcut icon" href="favicon.ico?v=c15d3577">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=af7db68e" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Yuchuan Zhang">
+
+  <script>
+    /* Apply a saved theme before first paint to avoid a flash (see assets/js/main.js). */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var theme = localStorage.getItem('site-theme');
+        if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- main.js loads GSAP (self-hosted, https://gsap.com/standard-license) for
+       the page's motion on its own, without holding up the page, and only
+       for visitors who have not asked for reduced motion.
+       Local release preview uses the dated public snapshot and sends no page views. -->
+  <script src="assets/js/main.js" data-gsap="assets/js/vendor/gsap.min.js" data-analytics="" defer></script>
+</head>
+<body id="top">
+
+<!-- Icon sprite: referenced below with <use href="#i-..."> -->
+<svg class="icon-sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3v-4.4"/><path d="M21.5 9.5V14"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7.5 9v6"/><path d="M11 9h2.25a3 3 0 0 1 0 6H11z"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<span id="new-tab-hint" hidden>Opens in a new tab</span>
+
+<!-- ======================================================================
+     Compact top bar (phones and tablets, below 1024px)
+     If you rename or add sections, update this list AND the sidebar list.
+     ====================================================================== -->
+<div class="topbar">
+  <div class="topbar__bar">
+    <a class="topbar__name" href="#top">Yuchuan Zhang</a>
+    <button class="menu-button js-only" type="button" aria-expanded="false" aria-controls="menu-panel" data-menu-button>
+      <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+      <span>Menu</span>
+    </button>
+  </div>
+  <div class="menu-panel" id="menu-panel">
+    <nav aria-label="Sections" data-nav>
+      <ul role="list" class="menu-nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#research">Selected Research</a></li>
+        <li><a href="#publications">Publications and Preprints</a></li>
+        <li><a href="#service">Service and Teaching</a></li>
+      </ul>
+    </nav>
+    <fieldset class="theme-switch js-only" data-theme-switch>
+      <legend class="label">Theme</legend>
+      <div class="segmented">
+        <label><input type="radio" name="theme-menu" value="system" checked><span><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg>System</span></label>
+        <label><input type="radio" name="theme-menu" value="light"><span><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Light</span></label>
+        <label><input type="radio" name="theme-menu" value="dark"><span><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg>Dark</span></label>
+      </div>
+    </fieldset>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- ====================================================================
+       PROFILE — sidebar on desktop, top section on phones and tablets
+       ==================================================================== -->
+  <header class="profile">
+    <div class="profile__card">
+
+      <!-- EDIT: portrait. A square photo, at least 480 × 480 px
+           (cropped from assets/img/originals/photo.jpg), plus a 256 × 256
+           copy that most screens load instead (see README). -->
+      <div class="portrait">
+        <img src="assets/img/portrait-256.jpg" srcset="assets/img/portrait-256.jpg 256w, assets/img/portrait.jpg 600w" sizes="8rem" alt="Portrait of Yuchuan Zhang" width="600" height="600" decoding="async" fetchpriority="high">
+      </div>
+
+      <div class="profile__main">
+        <!-- EDIT: name, position, affiliation -->
+        <h1 class="profile__name">Yuchuan Zhang</h1>
+        <p class="profile__role">Ph.D. Student in Mathematics</p>
+        <p class="profile__affil">
+          <a href="https://www.math.purdue.edu/" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Department of Mathematics</a><br>
+          Purdue University
+        </p>
+        <p class="profile__email"><a href="mailto:zhan5978@purdue.edu">zhan5978@purdue.edu</a></p>
+        <p class="profile__office">Office: MATH 717</p>
+
+        <!-- EDIT: research interests (one <li> per interest) -->
+        <div class="profile__block">
+          <p class="label">Research interests</p>
+          <ul role="list" class="interests">
+            <li>Scientific Machine Learning</li>
+            <li>Numerical Analysis</li>
+            <li>AI for Science</li>
+          </ul>
+        </div>
+
+        <!-- EDIT: academic profile links.
+             Inactive:  <span class="plink is-inactive" ...>  (no href)
+             Active:    <a class="plink" href="https://scholar.google.com/..." target="_blank" rel="noopener" aria-describedby="new-tab-hint">  -->
+        <ul role="list" class="profile-links" aria-label="Academic profiles">
+          <li><a class="plink" href="mailto:zhan5978@purdue.edu" title="zhan5978@purdue.edu"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a></li>
+          <li><a class="plink" href="https://scholar.google.com/citations?user=CGjCCDIAAAAJ&amp;hl=en" rel="me noopener" title="Google Scholar profile" target="_blank" aria-describedby="new-tab-hint"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg>Scholar</a></li>
+          <li><a class="plink" href="https://orcid.org/0009-0000-5101-4611" rel="me noopener" title="ORCID iD 0009-0000-5101-4611" target="_blank" aria-describedby="new-tab-hint"><svg class="icon" aria-hidden="true"><use href="#i-id"/></svg>ORCID</a></li>
+          <li><a class="plink" href="https://www.linkedin.com/in/yuchuan-zhang/" rel="me noopener" title="LinkedIn profile" target="_blank" aria-describedby="new-tab-hint"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>LinkedIn</a></li>
+        </ul>
+
+        <!-- EDIT: CV button. When the PDF exists, replace the <span> with:
+             <a class="btn btn--block" href="assets/files/cv.pdf" target="_blank" rel="noopener" aria-describedby="new-tab-hint">...Download CV</a> -->
+        <span class="btn btn--block is-inactive" title="CV not yet available">
+          <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>CV — Coming soon
+        </span>
+      </div>
+    </div>
+
+    <nav class="sidenav" aria-label="Sections" data-nav>
+      <ul role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#research">Selected Research</a></li>
+        <li><a href="#publications">Publications and Preprints</a></li>
+        <li><a href="#service">Service and Teaching</a></li>
+      </ul>
+    </nav>
+
+    <fieldset class="theme-switch theme-switch--sidebar js-only" data-theme-switch>
+      <legend class="label">Theme</legend>
+      <div class="segmented">
+        <label title="System"><input type="radio" name="theme-sidebar" value="system" checked><span><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg><span class="seg-text">System</span></span></label>
+        <label title="Light"><input type="radio" name="theme-sidebar" value="light"><span><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><span class="seg-text">Light</span></span></label>
+        <label title="Dark"><input type="radio" name="theme-sidebar" value="dark"><span><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><span class="seg-text">Dark</span></span></label>
+      </div>
+    </fieldset>
+  </header>
+
+  <div class="content">
+    <main id="main" tabindex="-1">
+
+      <!-- ==================================================================
+           ABOUT
+           ================================================================== -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 class="section__title" id="about-title">About</h2>
+
+        <!-- EDIT: one-sentence research statement -->
+        <p class="lead">My research interests lie in scientific machine learning and AI for science, with a particular focus on embedding mathematical structure into learning methods through hard constraints.</p>
+
+        <!-- A biography can go here as <div class="prose"><p>…</p></div>;
+             degrees, dates and advisors are already in the Education list. -->
+
+        <!-- EDIT: education entries (newest first), each with its university's
+             logo from assets/img/universities/ (sources are noted in the
+             README there). Logos with a dark-theme version come as a pair:
+             .edu__logo--on-light and .edu__logo--on-dark. -->
+        <h3 class="subhead">Education</h3>
+        <ol role="list" class="timeline timeline--education">
+          <li>
+            <span class="timeline__when">Aug 2025 to present</span>
+            <div class="edu">
+              <span class="edu__mark">
+                <img class="edu__logo edu__logo--purdue edu__logo--on-light" src="assets/img/universities/purdue-seal.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+                <img class="edu__logo edu__logo--purdue edu__logo--on-dark" src="assets/img/universities/purdue-seal-white.svg" alt="" width="34" height="34" loading="lazy" decoding="async">
+              </span>
+              <div>
+                <p class="timeline__what"><strong>Ph.D. in Mathematics</strong>, Purdue University</p>
+                <p class="timeline__note">Advisor: Prof. <a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Suchuan Dong</a></p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="timeline__when">Sep 2023 to Mar 2025</span>
+            <div class="edu">
+              <span class="edu__mark">
+                <img class="edu__logo edu__logo--uw edu__logo--on-light" src="assets/img/universities/uw-w-purple.svg" alt="" width="32" height="22" loading="lazy" decoding="async">
+                <img class="edu__logo edu__logo--uw edu__logo--on-dark" src="assets/img/universities/uw-w-white.svg" alt="" width="32" height="22" loading="lazy" decoding="async">
+              </span>
+              <div>
+                <p class="timeline__what"><strong>M.S. in Applied Mathematics</strong>, University of Washington</p>
+                <p class="timeline__note">Advisor: Prof. <a href="https://jingweihu-math.github.io/webpage/" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Jingwei Hu</a></p>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="timeline__when">Sep 2019 to Jun 2023</span>
+            <div class="edu">
+              <span class="edu__mark">
+                <img class="edu__logo edu__logo--scu" src="assets/img/universities/scu-emblem.png" alt="" width="34" height="34" loading="lazy" decoding="async">
+              </span>
+              <div>
+                <p class="timeline__what"><strong>B.S. in Computational and Applied Mathematics</strong>, Sichuan University</p>
+                <p class="timeline__note">Advisors: Prof. <a href="https://math.scu.edu.cn/info/1252/2489.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Hao Wang</a> and Dr. <a href="https://yangshuaiwang.github.io/" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Yangshuai Wang</a></p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ==================================================================
+           NEWS
+           Newest first; one short sentence per item. Copy an <li> to add one.
+           Items older than 12 months (from each <time datetime>) are folded
+           behind the "Earlier news" button by assets/js/main.js.
+           ================================================================== -->
+      <section class="section" id="news" aria-labelledby="news-title">
+        <h2 class="section__title" id="news-title">News</h2>
+        <ol role="list" class="timeline timeline--news" id="news-list" data-news>
+          <li>
+            <time class="timeline__when" datetime="2026-10">Oct 2026</time>
+            <p class="timeline__what">New preprint with Prof. <a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Suchuan Dong</a> on exact boundary conditions for curved triangular domains: <a href="https://arxiv.org/abs/2610.17392" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv:2610.17392</a>.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2026-09">Sep 2026</time>
+            <p class="timeline__what">Gave a talk at the <a href="https://www.siam.org/conferences-events/section-meetings/great-lakes-section-of-siam-annual-meeting-2026" target="_blank" rel="noopener" aria-describedby="new-tab-hint">SIAM Great Lakes Section Annual Meeting (GLSIAM 2026)</a>, Purdue University.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2026-08">Aug 2026</time>
+            <p class="timeline__what">Paper on exact boundary conditions for curved quadrilateral domains accepted in <a href="https://doi.org/10.1016/j.cma.2026.119302" target="_blank" rel="noopener" aria-describedby="new-tab-hint"><em>Computer Methods in Applied Mechanics and Engineering</em></a>.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2026-03">Mar 2026</time>
+            <p class="timeline__what">Preprint on curved quadrilateral domains posted: <a href="https://arxiv.org/abs/2603.21909" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv:2603.21909</a>.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2026-01">Jan 2026</time>
+            <p class="timeline__what">Passed the qualifying exams of the Department of Mathematics, Purdue University.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2025-08">Aug 2025</time>
+            <p class="timeline__what">Started the Ph.D. program in Mathematics at Purdue University, advised by Prof. <a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Suchuan Dong</a>.</p>
+          </li>
+          <li>
+            <time class="timeline__when" datetime="2025-03">Mar 2025</time>
+            <p class="timeline__what">Completed the M.S. in Applied Mathematics at the University of Washington.</p>
+          </li>
+        </ol>
+        <button class="chip chip--toggle fold-more js-only" type="button" aria-expanded="false" aria-controls="news-list" data-fold-toggle hidden><span>Earlier news (<span data-fold-count>0</span>)</span></button>
+      </section>
+
+      <!-- ==================================================================
+           SELECTED RESEARCH
+           Copy one <article class="project"> block per research direction:
+           its title and summary, the panel of animations, then one
+           <li class="paper"> card per paper in .papers. On wider screens the
+           cards fill two columns, left to right and then top to bottom.
+           ================================================================== -->
+      <section class="section" id="research" aria-labelledby="research-title">
+        <h2 class="section__title" id="research-title">Selected Research</h2>
+
+        <article class="project">
+          <h3 class="project__title">Exact boundary conditions on curved domains for physics-informed machine learning</h3>
+          <p class="project__summary">A systematic construction of trial functions that satisfy Dirichlet, Neumann, and Robin conditions exactly on domains with arbitrarily curved boundaries. It combines exact domain mappings, TFC constrained expressions, and transfinite interpolation. Paired with extreme learning machines (ELM-type randomized neural networks), the boundary conditions hold to machine precision. Supervised by and in collaboration with <a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Prof.&nbsp;Suchuan Dong</a>.</p>
+          <!-- EDIT: the animations, one per paper, shown one at a time in this
+               panel. Each frame's id matches the value of the radio button on
+               its paper's card below; the arrows step through the cards in
+               order. They come from tools/make_figures.py; visitors who
+               prefer reduced motion get the static versions. -->
+          <figure class="maps">
+            <div class="maps__controls js-only">
+              <button class="chip chip--icon" type="button" aria-label="Previous paper" data-maps-step="-1"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+              <span class="maps__count" aria-hidden="true" data-maps-count></span>
+              <button class="chip chip--icon" type="button" aria-label="Next paper" data-maps-step="1"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+              <button class="chip maps__pause" type="button" aria-pressed="false" data-maps-pause>Pause</button>
+            </div>
+            <p class="visually-hidden" aria-live="polite" data-maps-status></p>
+            <div class="maps__frame is-current" id="map-quad">
+              <p class="maps__name">Curved quadrilateral domains</p>
+              <div class="maps__media">
+                <picture>
+                  <source srcset="assets/img/research/quad-domain-map-static.svg?v=13f2eb05" media="(prefers-reduced-motion: reduce)">
+                  <img src="assets/img/research/quad-domain-map.svg?v=2c7c39dc" alt="Animation: the paper's curved quadrilateral test domain, with its grid, deforms into the reference square through the exact transfinite map and back. Sides AB and AD carry Dirichlet conditions, sides BC and CD Robin conditions, and the corner where the two Robin sides meet is circled." width="640" height="400" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <p class="maps__legend">
+                <span class="maps__formula">&Omega; &rarr; &Omega;<sub>st</sub></span>
+                <span class="key key--dirichlet">Dirichlet</span>
+                <span class="key key--robin">Robin</span>
+                <span class="key key--corner">Corner of two Robin&nbsp;sides</span>
+              </p>
+            </div>
+            <div class="maps__frame" id="map-tri">
+              <p class="maps__name">Curved triangular domains</p>
+              <div class="maps__media">
+                <picture>
+                  <source srcset="assets/img/research/tri-domain-map-static.svg?v=4180f61c" media="(prefers-reduced-motion: reduce)">
+                  <img src="assets/img/research/tri-domain-map.svg?v=5befe667" alt="Animation: the paper's curved triangular test domain, with a block-structured grid centred on the triangle's centroid, deforms into the standard triangle through the exact Barnhill-type map and back. Sides AB and AC carry Robin conditions, side BC Dirichlet conditions, and the corner where the two Robin sides meet is circled." width="640" height="400" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <p class="maps__legend">
+                <span class="maps__formula">&Omega; &rarr; &Omega;<sub>st</sub></span>
+                <span class="key key--dirichlet">Dirichlet</span>
+                <span class="key key--robin">Robin</span>
+                <span class="key key--corner">Corner of two Robin&nbsp;sides</span>
+              </p>
+            </div>
+            <figcaption class="maps__caption">Each animation takes a test domain from one of the papers to the standard domain through that paper&rsquo;s exact map, where the boundary conditions are enforced.</figcaption>
+          </figure>
+          <!-- EDIT: one card per paper: its name, venue, a short note on what
+               it adds, and its links. A paper with an animation also gets the
+               radio button and label at the top of its card (unique id, value
+               = the id of its frame above, aria-labelledby = its name); the
+               first one is checked. -->
+          <fieldset class="papers">
+            <legend class="papers__legend js-only">Select a paper to show its animation above.</legend>
+            <ul role="list" class="papers__list">
+              <li class="paper">
+                <input class="paper__input visually-hidden js-only" type="radio" name="domain-map" id="pick-quad" value="map-quad" aria-labelledby="paper-quad" checked>
+                <label class="paper__pick js-only" for="pick-quad"><span class="paper__dot"></span></label>
+                <div class="paper__body">
+                  <h4 class="paper__title" id="paper-quad">Curved quadrilateral domains</h4>
+                  <p class="paper__venue">Journal article, CMAME 2026</p>
+                  <p class="paper__note">Treats the compatibility constraints where Neumann or Robin boundaries&nbsp;meet.</p>
+                  <ul role="list" class="links" aria-label="Links for the curved quadrilateral domains paper">
+                    <li><a class="chip" href="https://doi.org/10.1016/j.cma.2026.119302" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Journal</a></li>
+                    <li><a class="chip" href="https://arxiv.org/abs/2603.21909" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv</a></li>
+                    <li><span class="chip is-inactive" title="Link to be added">Code<span class="visually-hidden"> (link to be added)</span></span></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="paper">
+                <input class="paper__input visually-hidden js-only" type="radio" name="domain-map" id="pick-tri" value="map-tri" aria-labelledby="paper-tri">
+                <label class="paper__pick js-only" for="pick-tri"><span class="paper__dot"></span></label>
+                <div class="paper__body">
+                  <h4 class="paper__title" id="paper-tri">Curved triangular domains</h4>
+                  <p class="paper__venue">Preprint, arXiv 2026</p>
+                  <p class="paper__note">Combines an exact map to the standard triangle with Barnhill transfinite interpolation and resolves the compatibility issues specific to triangles, giving closed-form trial&nbsp;functions.</p>
+                  <ul role="list" class="links" aria-label="Links for the curved triangular domains paper">
+                    <li><span class="chip is-inactive" title="Journal version not yet available">Journal<span class="visually-hidden"> (journal version not yet available)</span></span></li>
+                    <li><a class="chip" href="https://arxiv.org/abs/2610.17392" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv</a></li>
+                    <li><span class="chip is-inactive" title="Link to be added">Code<span class="visually-hidden"> (link to be added)</span></span></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </fieldset>
+        </article>
+      </section>
+
+      <!-- ==================================================================
+           PUBLICATIONS AND PREPRINTS
+           Copy one <li class="pub"> block per paper, newest first. Give each
+           panel a unique id and point the matching button's aria-controls at
+           it. Links: Journal (an inactive chip until it is published),
+           arXiv, Abstract (the published version), BibTeX (from the latest
+           source), Code (an inactive chip until it is public). Papers after
+           the fifth fold behind "Earlier publications" (assets/js/main.js).
+           ================================================================== -->
+      <section class="section" id="publications" aria-labelledby="publications-title">
+        <h2 class="section__title" id="publications-title">Publications and Preprints</h2>
+        <p class="section__note">Full list on <a href="https://scholar.google.com/citations?user=CGjCCDIAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Google Scholar</a>. <span aria-hidden="true">* Corresponding author.</span></p>
+
+        <ol role="list" class="pubs" id="pub-list" data-pubs>
+          <li class="pub">
+            <div class="pub__body">
+              <h3 class="pub__title">A novel method for enforcing exactly Dirichlet, Neumann and Robin conditions on general quadrilateral domains with curved boundaries for physics informed machine learning</h3>
+              <p class="pub__authors"><a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Suchuan Dong</a><span class="corr" title="Corresponding author" aria-hidden="true">*</span><span class="visually-hidden"> (corresponding author)</span> and <strong class="me">Yuchuan Zhang</strong></p>
+              <p class="pub__venue"><em>Computer Methods in Applied Mechanics and Engineering</em>, vol. 462, 119302, 2026.</p>
+              <ul role="list" class="links" aria-label="Resources">
+                <li><a class="chip" href="https://doi.org/10.1016/j.cma.2026.119302" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Journal</a></li>
+                <li><a class="chip" href="https://arxiv.org/abs/2603.21909" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv</a></li>
+                <li class="js-only"><button class="chip chip--toggle" type="button" aria-expanded="false" aria-controls="pub1-abstract" data-toggle>Abstract</button></li>
+                <li class="js-only"><button class="chip chip--toggle" type="button" aria-expanded="false" aria-controls="pub1-bibtex" data-toggle>BibTeX</button></li>
+                <li><span class="chip is-inactive" title="Link to be added">Code<span class="visually-hidden"> (link to be added)</span></span></li>
+              </ul>
+              <div class="panel" id="pub1-abstract" data-collapsible>
+                <p class="panel__label">Abstract, arXiv version</p>
+                <p>We present a systematic method for exactly enforcing Dirichlet, Neumann, and Robin type conditions on general quadrilateral domains with arbitrary curved boundaries. Our method is built upon exact mappings between general quadrilateral domains and the standard domain, and employs a combination of TFC (theory of functional connections) constrained expressions and transfinite interpolations. When Neumann or Robin boundaries are present, especially when two Neumann (or Robin) boundaries meet at a vertex, it is critical to enforce exactly the induced compatibility constraints at the intersection, in order to enforce exactly the imposed conditions on the joining boundaries. We analyze in detail and present constructions for handling the imposed boundary conditions and the induced compatibility constraints for two types of situations: (i) when Neumann (or Robin) boundary only intersects with Dirichlet boundaries, and (ii) when two Neumann (or Robin) boundaries intersect with each other. We describe a four-step procedure to systematically formulate the general form of functions that exactly satisfy the imposed Dirichlet, Neumann, or Robin conditions on general quadrilateral domains. The method developed herein has been implemented together with the extreme learning machine (ELM) technique we have developed recently for scientific machine learning. Ample numerical experiments are presented with several linear/nonlinear stationary/dynamic problems on a variety of two-dimensional domains with complex boundary geometries. Simulation results demonstrate that the proposed method has enforced the Dirichlet, Neumann, and Robin conditions on curved domain boundaries exactly, with the numerical boundary-condition errors at the machine accuracy.</p>
+              </div>
+              <div class="panel" id="pub1-bibtex" data-collapsible>
+                <div class="panel__head">
+                  <p class="panel__label">BibTeX</p>
+                  <button class="chip chip--small js-only" type="button" data-copy="pub1-bibtex-code"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label aria-live="polite">Copy</span></button>
+                </div>
+<pre><code id="pub1-bibtex-code">@article{dong2026quadrilateral,
+  title   = {A novel method for enforcing exactly {D}irichlet, {N}eumann and {R}obin conditions on general quadrilateral domains with curved boundaries for physics informed machine learning},
+  author  = {Dong, Suchuan and Zhang, Yuchuan},
+  journal = {Computer Methods in Applied Mechanics and Engineering},
+  volume  = {462},
+  pages   = {119302},
+  year    = {2026},
+  issn    = {0045-7825},
+  doi     = {10.1016/j.cma.2026.119302},
+  url     = {https://www.sciencedirect.com/science/article/pii/S004578252600575X}
+}</code></pre>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub">
+            <div class="pub__body">
+              <h3 class="pub__title">A Method for Exact Enforcement of Boundary Conditions on General Curved Triangular Domains: Algorithm and Application to Scientific Machine Learning</h3>
+              <p class="pub__authors"><a href="https://www.math.purdue.edu/~sdong/index.htm" target="_blank" rel="noopener" aria-describedby="new-tab-hint">Suchuan Dong</a><span class="corr" title="Corresponding author" aria-hidden="true">*</span><span class="visually-hidden"> (corresponding author)</span> and <strong class="me">Yuchuan Zhang</strong></p>
+              <p class="pub__venue">arXiv preprint arXiv:2610.17392, 2026.</p>
+              <ul role="list" class="links" aria-label="Resources">
+                <li><span class="chip is-inactive" title="Journal version not yet available">Journal<span class="visually-hidden"> (journal version not yet available)</span></span></li>
+                <li><a class="chip" href="https://arxiv.org/abs/2610.17392" target="_blank" rel="noopener" aria-describedby="new-tab-hint">arXiv</a></li>
+                <li class="js-only"><button class="chip chip--toggle" type="button" aria-expanded="false" aria-controls="pub2-abstract" data-toggle>Abstract</button></li>
+                <li class="js-only"><button class="chip chip--toggle" type="button" aria-expanded="false" aria-controls="pub2-bibtex" data-toggle>BibTeX</button></li>
+                <li><span class="chip is-inactive" title="Link to be added">Code<span class="visually-hidden"> (link to be added)</span></span></li>
+              </ul>
+              <div class="panel" id="pub2-abstract" data-collapsible>
+                <p class="panel__label">Abstract</p>
+                <p>We present a method for enforcing exactly Dirichlet, Neumann, and Robin conditions on general triangular domains with arbitrarily curved boundaries. The algorithmic constructions developed here complements those in a previous work for general quadrilateral domains. Our method combines (i) the exact mapping between a general curved triangular domain and the standard triangle, (ii) TFC constrained expressions, and (iii) Barnhill transfinite interpolations, to provide explicit closed-form trial ansatze that mathematically satisfy the imposed boundary conditions exactly. Corner compatibility induced by the boundary conditions is pivotal, and enforcing exactly the imposed boundary conditions hinges on the exact enforcement of the induced compatibility constraints. The corner compatibility associated with the acute vertices of the standard triangle and the coupling between gradient components when the hypotenuse corresponds to a Neumann/Robin boundary pose particular challenges. Two strategies are critical to resolving these issues, by reformulating conditional corner constraints into equivalent unconditional forms and by introducing a separate TFC-style auxiliary edge construction together with an associated linear solve on the hypotenuse. We analyze the corner compatibility constraints and present formulations for the general form of functions that exactly satisfy the imposed Dirichlet, Neumann, or Robin conditions on curved triangular domains. The proposed method has been implemented using extreme learning machine type randomized neural networks for solving PDE problems. We present ample numerical experiments with linear/nonlinear PDE problems on a variety of domains with complex boundary geometries. Numerical results show that the current method has enforced the Dirichlet, Neumann, and Robin conditions on curved domain boundaries to the machine precision.</p>
+              </div>
+              <div class="panel" id="pub2-bibtex" data-collapsible>
+                <div class="panel__head">
+                  <p class="panel__label">BibTeX</p>
+                  <button class="chip chip--small js-only" type="button" data-copy="pub2-bibtex-code"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label aria-live="polite">Copy</span></button>
+                </div>
+<pre><code id="pub2-bibtex-code">@misc{dong2026triangular,
+  title         = {A Method for Exact Enforcement of Boundary Conditions on General Curved Triangular Domains: Algorithm and Application to Scientific Machine Learning},
+  author        = {Dong, Suchuan and Zhang, Yuchuan},
+  year          = {2026},
+  eprint        = {2610.17392},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NA},
+  doi           = {10.48550/arXiv.2610.17392},
+  url           = {https://arxiv.org/abs/2610.17392}
+}</code></pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <button class="chip chip--toggle fold-more js-only" type="button" aria-expanded="false" aria-controls="pub-list" data-fold-toggle hidden><span>Earlier publications (<span data-fold-count>0</span>)</span></button>
+      </section>
+
+      <!-- ==================================================================
+           SERVICE AND TEACHING
+           One row per role, named in the left column. Add a journal to the
+           Reviewer row, ordered by impact factor, highest first; add a
+           course as a new <li> right after the Teaching Assistant row,
+           newest first, without the label <span> when the role is the same.
+           ================================================================== -->
+      <section class="section" id="service" aria-labelledby="service-title">
+        <h2 class="section__title" id="service-title">Service and Teaching</h2>
+        <ul role="list" class="timeline">
+          <li>
+            <span class="timeline__when">Reviewer</span>
+            <p class="timeline__what"><a href="https://www.nature.com/natmachintell/" target="_blank" rel="noopener" aria-describedby="new-tab-hint"><em>Nature Machine Intelligence</em></a>, <a href="https://pubs.aip.org/aip/pof" target="_blank" rel="noopener" aria-describedby="new-tab-hint"><em>Physics of Fluids</em></a></p>
+          </li>
+          <li>
+            <span class="timeline__when">Teaching Assistant</span>
+            <div>
+              <p class="timeline__what"><a href="https://www.math.purdue.edu/academic/courses/semester/202620/ma16600/index.html" target="_blank" rel="noopener" aria-describedby="new-tab-hint">MA 16600 Analytic Geometry and Calculus&nbsp;II</a></p>
+              <p class="timeline__note">Spring 2026, Department of Mathematics, Purdue University</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ==================================================================
+           VISITOR MAP
+           The land and the grid lines are drawn by tools/make_visitor_map.py.
+           Cities come from assets/data/visitors.json (see README); until it
+           lists any, the map says that analytics is not connected.
+           ================================================================== -->
+      <section class="visitors" aria-labelledby="visitors-title">
+        <div class="visitors__text">
+          <h2 class="minor-title" id="visitors-title">Visitors</h2>
+          <!-- Filled in by main.js, after the page has loaded, from the
+               analytics endpoint or the snapshot in assets/data/visitors.json;
+               a dash means no figures. The figures count page views, not
+               visitors. The period switch appears only when the endpoint
+               sends all-time figures; the checked button is the period shown
+               first. -->
+          <fieldset class="visitor-period" data-visitor-period hidden>
+            <legend class="visually-hidden">Period shown</legend>
+            <div class="segmented">
+              <label><input type="radio" name="visitor-period" value="year" checked><span>Last 12 months</span></label>
+              <label><input type="radio" name="visitor-period" value="all"><span>All time</span></label>
+            </div>
+          </fieldset>
+          <dl class="visitor-stats">
+            <div><dt>Page views</dt><dd data-visitor-total="visits"><span aria-hidden="true">&mdash;</span><span class="visually-hidden">not available yet</span></dd></div>
+            <div><dt>Countries</dt><dd data-visitor-total="countries"><span aria-hidden="true">&mdash;</span><span class="visually-hidden">not available yet</span></dd></div>
+            <div><dt>Cities</dt><dd data-visitor-total="cities"><span aria-hidden="true">&mdash;</span><span class="visually-hidden">not available yet</span></dd></div>
+          </dl>
+          <p class="visitor-recent" data-visitor-recent><span aria-hidden="true">&mdash;</span><span class="visually-hidden">Not available yet:</span> page views in the last 30&nbsp;days</p>
+          <p class="visitor-footnote" data-visitor-note>Figures count page views, not unique visitors, over the last 12 months. Cities with fewer than 3 page views are left off the&nbsp;map.</p>
+        </div>
+        <div class="visitor-map" data-visitor-map="assets/data/visitors.json">
+          <svg class="visitor-map__svg" viewBox="0 0 400 157.8" aria-hidden="true" focusable="false">
+            <path class="visitor-map__lines" d="M66.7 0v157.8M133.3 0v157.8M200 0v157.8M266.7 0v157.8M333.3 0v157.8M0 126.7h400M0 93.3h400M0 60h400M0 26.7h400"/>
+            <path class="visitor-map__land" d="M106.2 1.6h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m21.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M86.4 4.7h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m43.2 0h0m3.6 0h0m3.6 0h0m28.8 0h0m50.4 0h0m3.6 0h0m3.6 0h0M66.6 7.8h0m3.6 0h0m7.2 0h0m10.8 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m39.6 0h0m7.2 0h0m90 0h0m3.6 0h0M64.8 10.9h0m3.6 0h0m14.4 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m28.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m90 0h0m36 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m36 0h0m7.2 0h0M1.8 14h0m61.2 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m25.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m86.4 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M18 17.1h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m10.8 0h0m3.6 0h0m3.6 0h0m7.2 0h0m7.2 0h0m3.6 0h0m3.6 0h0m21.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m50.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M1.8 20.3h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0m3.6 0h0m3.6 0h0m32.4 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M10.8 23.4h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m14.4 0h0m21.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M19.8 26.5h0m3.6 0h0m3.6 0h0m7.2 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m25.2 0h0m3.6 0h0m86.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0M25.2 29.6h0m3.6 0h0m25.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m64.8 0h0m21.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m21.6 0h0m3.6 0h0M52.2 32.7h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m25.2 0h0M61.2 35.9h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0M59.4 39h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M64.8 42.1h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m72 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m7.2 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M63 45.2h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m72 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m18 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0M64.8 48.3h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m75.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m10.8 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m14.4 0h0M66.6 51.4h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m79.2 0h0m3.6 0h0m18 0h0m10.8 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m25.2 0h0M68.4 54.6h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m79.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m7.2 0h0m3.6 0h0M70.2 57.7h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m82.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M75.6 60.8h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m7.2 0h0m82.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M81 63.9h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0m75.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M82.8 67h0m3.6 0h0m3.6 0h0m93.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0M27 70.1h0m57.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m10.8 0h0m68.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M86.4 73.3h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m7.2 0h0m3.6 0h0m57.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m25.2 0h0m3.6 0h0m3.6 0h0m14.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m18 0h0M99 76.4h0m3.6 0h0m3.6 0h0m75.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m28.8 0h0m3.6 0h0m25.2 0h0m3.6 0h0m3.6 0h0M104.4 79.5h0m79.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m39.6 0h0m3.6 0h0m21.6 0h0m7.2 0h0m3.6 0h0m14.4 0h0m3.6 0h0M106.2 82.6h0m10.8 0h0m7.2 0h0m3.6 0h0m3.6 0h0m54 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m32.4 0h0m46.8 0h0m3.6 0h0M115.2 85.7h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m54 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m36 0h0m50.4 0h0M117 88.9h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m68.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m21.6 0h0M115.2 92h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m68.4 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m64.8 0h0m10.8 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0M113.4 95.1h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m72 0h0m10.8 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0M111.6 98.2h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m75.6 0h0m36 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0M113.4 101.3h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m75.6 0h0m3.6 0h0m32.4 0h0m3.6 0h0m3.6 0h0m10.8 0h0M115.2 104.4h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m57.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m90 0h0m3.6 0h0m3.6 0h0M117 107.6h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m104.4 0h0m3.6 0h0m7.2 0h0M118.8 110.7h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m7.2 0h0m3.6 0h0m82.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0M124.2 113.8h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m61.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m82.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m36 0h0M122.4 116.9h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m64.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m14.4 0h0m79.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m21.6 0h0M124.2 120h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m72 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m10.8 0h0m79.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M122.4 123.1h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m75.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m93.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M124.2 126.3h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m79.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m97.2 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M122.4 129.4h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m82.8 0h0m3.6 0h0m3.6 0h0m100.8 0h0m3.6 0h0m3.6 0h0m10.8 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M120.6 132.5h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m219.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0M118.8 135.6h0m3.6 0h0m3.6 0h0m3.6 0h0m3.6 0h0m223.2 0h0m3.6 0h0m3.6 0h0m32.4 0h0M120.6 138.7h0m3.6 0h0m3.6 0h0m234 0h0M122.4 141.9h0m3.6 0h0m262.8 0h0M117 145h0m3.6 0h0m3.6 0h0m262.8 0h0M118.8 148.1h0m3.6 0h0m154.8 0h0M117 151.2h0m3.6 0h0m14.4 0h0M122.4 154.3h0m3.6 0h0"/>
+            <g class="visitor-map__cities"></g>
+          </svg>
+          <p class="visitor-map__empty">
+            <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span data-visitor-empty>Visitor analytics not connected.</span>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- EDIT: footer -->
+    <footer class="site-footer">
+      <!-- EDIT: mailing address -->
+      <address class="site-footer__address"><span class="nowrap">Department of Mathematics,</span> <span class="nowrap">Purdue University,</span> <span class="nowrap">150 N. University Street,</span> <span class="nowrap">West Lafayette, IN 47907-2067</span></address>
+      <p>© 2026 Yuchuan Zhang</p>
+      <p>Last updated October 2026</p>
+      <p><a href="#top" class="to-top">Back to top</a></p>
+    </footer>
+  </div>
+</div>
+
+</body>
+</html>

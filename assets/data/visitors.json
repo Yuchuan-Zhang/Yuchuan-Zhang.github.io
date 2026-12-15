@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-15",
+  "period": "the last 12 months",
+  "minimum": 3,
+  "counting": "page views",
+  "totals": {
+    "visits": 182,
+    "countries": 11,
+    "cities": 21,
+    "last30Days": 70
+  },
+  "cities": [
+    {
+      "city": "Lafayette",
+      "region": "Indiana",
+      "country": "United States",
+      "lat": 40.4,
+      "lon": -86.9,
+      "visits": 91
+    },
+    {
+      "city": "West Lafayette",
+      "region": "Indiana",
+      "country": "United States",
+      "lat": 40.4,
+      "lon": -86.9,
+      "visits": 36
+    },
+    {
+      "city": "Kitchener",
+      "region": "Ontario",
+      "country": "Canada",
+      "lat": 43.4,
+      "lon": -80.5,
+      "visits": 8
+    },
+    {
+      "city": "Indianapolis",
+      "region": "Indiana",
+      "country": "United States",
+      "lat": 39.8,
+      "lon": -86.2,
+      "visits": 7
+    },
+    {
+      "city": "Philadelphia",
+      "region": "Pennsylvania",
+      "country": "United States",
+      "lat": 40,
+      "lon": -75.2,
+      "visits": 7
+    },
+    {
+      "city": "Sydney",
+      "region": "New South Wales",
+      "country": "Australia",
+      "lat": -33.9,
+      "lon": 151.2,
+      "visits": 5
+    },
+    {
+      "city": "Detroit",
+      "region": "Michigan",
+      "country": "United States",
+      "lat": 42.3,
+      "lon": -83,
+      "visits": 4
+    },
+    {
+      "city": "Hong Kong",
+      "region": "",
+      "country": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2,
+      "visits": 4
+    },
+    {
+      "city": "Singapore",
+      "region": "",
+      "country": "Singapore",
+      "lat": 1.3,
+      "lon": 103.9,
+      "visits": 3
+    }
+  ]
+}
