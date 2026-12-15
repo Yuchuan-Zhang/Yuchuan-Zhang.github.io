@@ -4,10 +4,10 @@
   "minimum": 3,
   "counting": "page views",
   "totals": {
-    "visits": 182,
-    "countries": 11,
-    "cities": 21,
-    "last30Days": 70
+    "visits": 211,
+    "countries": 12,
+    "cities": 28,
+    "last30Days": 99
   },
   "cities": [
     {
@@ -16,7 +16,7 @@
       "country": "United States",
       "lat": 40.4,
       "lon": -86.9,
-      "visits": 91
+      "visits": 96
     },
     {
       "city": "West Lafayette",
@@ -24,7 +24,7 @@
       "country": "United States",
       "lat": 40.4,
       "lon": -86.9,
-      "visits": 36
+      "visits": 49
     },
     {
       "city": "Kitchener",
@@ -73,6 +73,14 @@
       "lat": 22.3,
       "lon": 114.2,
       "visits": 4
+    },
+    {
+      "city": "Boardman",
+      "region": "Oregon",
+      "country": "United States",
+      "lat": 45.8,
+      "lon": -119.7,
+      "visits": 3
     },
     {
       "city": "Singapore",
