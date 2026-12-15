@@ -602,18 +602,25 @@
     return others && (all.cities === undefined || Array.isArray(all.cities));
   }
 
+  // The period as the footnote names it: "the last 12 months" becomes
+  // "Last 12 months".
+  function periodLabel(period) {
+    var text = String(period).replace(/^the\s+/i, '');
+    return text.charAt(0).toUpperCase() + text.slice(1);
+  }
+
   // The periods the figures can be shown for: the reporting period (the last
   // 12 months), and all time when the figures include it. Each has its
   // totals, its cities and the words for the footnote.
   function periodViews(data) {
     var views = [{
       key: 'year', totals: data.totals || {}, cities: data.cities || [],
-      span: 'over ' + (data.period || 'the last 12 months')
+      label: periodLabel(data.period || 'the last 12 months')
     }];
     if (usableAllTime(data.allTime)) {
       views.push({
         key: 'all', totals: data.allTime.totals, cities: data.allTime.cities || [],
-        span: 'since ' + longDate(data.allTime.since)
+        label: 'Since ' + longDate(data.allTime.since)
       });
     }
     return views;
@@ -663,12 +670,20 @@
       recent.textContent = visitsText(last30).replace(/^\d+/, countText(last30)) + ' in the last 30\u00a0days';
     }
 
+    // Footnote: the period and the update date on one line ("Last 12 months
+    // · Updated 15 December 2026"), and on the next which cities the map
+    // leaves off (hidden when it shows every city).
     var note = document.querySelector('[data-visitor-note]');
     if (note) {
       var updated = longDate(data.updated);
-      var text = 'Figures count page views, not unique visitors, ' + view.span + (updated ? ', updated ' + updated : '') + '.';
-      if (data.minimum > 1) text += ' Cities with fewer than ' + data.minimum + ' page views are left off the\u00a0map.';
-      note.textContent = text;
+      note.textContent = view.label + (updated ? ' \u00b7 Updated ' + updated : '');
+    }
+    var minimumNote = document.querySelector('[data-visitor-minimum]');
+    if (minimumNote) {
+      minimumNote.hidden = !(data.minimum > 1);
+      if (data.minimum > 1) {
+        minimumNote.textContent = 'Only cities with at least ' + data.minimum + ' page views are shown on the\u00a0map.';
+      }
     }
   }
 
